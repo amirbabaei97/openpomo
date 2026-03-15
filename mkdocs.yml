@@ -1,0 +1,42 @@
+site_name: OpenPomo
+site_description: Openpomo is a FOSS implementation of the pomodoro technique across multiple platforms.
+site_url: https://openpomo.com
+repo_url: https://github.com/amirbabaei97/openpomo
+repo_name: amirbabaei97/openpomo
+
+theme:
+  name: material
+  palette:
+    # Scheme toggle for light/dark mode
+    - media: "(prefers-color-scheme: light)"
+      scheme: default
+      primary: teal
+      accent: teal
+      toggle:
+        icon: material/brightness-7
+        name: Switch to dark mode
+    - media: "(prefers-color-scheme: dark)"
+      scheme: slate
+      primary: teal
+      accent: teal
+      toggle:
+        icon: material/brightness-4
+        name: Switch to light mode
+  features:
+    - navigation.instant
+    - navigation.tracking
+    - content.code.copy
+    - content.code.annotate
+
+markdown_extensions:
+  - admonition
+  - pymdownx.highlight:
+      anchor_linenums: true
+      line_spans: __span
+      pygments_lang_class: true
+  - pymdownx.inlinehilite
+  - pymdownx.snippets
+  - pymdownx.superfences
+
+nav:
+  - Home: index.md
